@@ -1,5 +1,5 @@
 let x = 10;
-const y = 20;
+let y = 20;
 
 
 if (y > x) {
