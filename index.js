@@ -12,4 +12,3 @@ if (y < x) {
 }
 
 
-// this code must not throw error! you shoud to do refactoring
