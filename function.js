@@ -13,6 +13,20 @@ function sum(x, y) {
 }
 sum(2, 3)
 
+function dif(x, y){
+    console.log(x - y)
+}
+dif(4, 5)
+
+function multipl(x, y){
+    console.log(x / y)
+}
+multipl(7, 5)
+
+function div(x, y){
+    console.log(x * y)
+}
+div(55, 10)
 
 
 
