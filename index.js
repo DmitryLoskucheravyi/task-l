@@ -1,32 +1,26 @@
 // let x = 10;
 // let y = 20;
 
-
 // if (y > x) {
 //     y = 1
 // }
-
 
 // if (y < x) {
 //     console.log(true)
 // }
 
+// const x = 10;
+// const y = 20;
 
+// let summ = 0;
 
-const x = 10;
-const y = 20;
+// if (x > y) {
+//     summ = y - x;
+// } else {
+//     summ = x + y
+// }
 
-
-let summ = 0;
-
-
-if (x > y) {
-    summ = y - x;
-} else {
-    summ = x + y
-}
-
-console.log(summ)
+// console.log(summ)
 
 // тебе нужно посмотреть на условие. и сделать так,чтобы if не выполнялся. сделаешь ето - получишь сумму. но, в конце есть один каверзний момент, ха-ха, где то нужно использовать лет, вместо конст, удачи)
 
