@@ -1,0 +1,29 @@
+.comment {
+    border: 1px solid black;
+    padding: 10px;
+    border-radius: 10px;
+    margin: 10px 0;
+    position: relative;
+
+    .comm-info {
+        display: flex;
+        justify-content: space-between;
+        font-size: 12px;
+    }
+
+    span {
+        position: absolute;
+        top: 5px;
+        right: 5px;
+        background-color: black;
+        padding: 5px;
+        color: rgb(255, 255, 254);
+
+    }
+}
+
+.comms{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+}

@@ -1,0 +1,23 @@
+{
+  "answers": [
+    {
+      "content": "hello guys",
+      "name": "dima",
+      "email": "dmitryloskucheravyi@gmail.com",
+      "id": "6RUnlIWO_DI"
+    },
+    {
+      "content": "guys what's happend&",
+      "name": "Liza",
+      "email": "dmitryloskucheravyi@gmail.com",
+      "id": "g4GX55irsTk"
+    },
+    {
+      "content": "lorem 10 90 ppp",
+      "name": "John",
+      "email": "vt241_ldv@student.ztu.edu.ua",
+      "id": "X7F_QZ80nM0"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

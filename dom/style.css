@@ -1,0 +1,153 @@
+/* body {
+    display: flex;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+}
+
+.app {
+
+    display: flex;
+    gap: 20px;
+    flex-direction: column;
+    width: fit-content;
+    height: fit-content;
+    padding: 20px;
+    border-radius: 20px;
+    align-items: center;
+    border: 1px solid rgb(182, 255, 182);
+
+    p {
+        color: rgb(182, 255, 182);
+        font-size: 22px;
+    }
+
+    .btns {
+        display: flex;
+        gap: 20px;
+
+    }
+
+    .btns button {
+        background: transparent;
+        border: 1px solid rgb(182, 255, 182);
+        padding: 10px 30px;
+        color: rgb(182, 255, 182);
+        transition: 0.33s;
+        font-size: 20px;
+        border-radius: 10px;
+        border: 3px solid black;
+
+
+    }
+
+    .btns button:hover {
+        background: rgb(182, 255, 182);
+        color: black;
+        outline: 1px solid rgb(182, 255, 182);
+        
+    }
+} */
+
+
+body {
+    background-color: rgb(39, 38, 38);
+}
+
+.inputs {
+    margin: 150px auto;
+    width: fit-content;
+    display: flex;
+    gap: 20px;
+}
+
+.square {
+    width: 150px;
+    height: 150px;
+    text-align: center;
+    font-size: 80px;
+    border: 2px solid rgb(39, 38, 38) !important;
+    outline: none;
+    border-radius: 10px;
+}
+
+.square:hover, .square:focus {
+    outline: 5px solid rgb(174, 255, 231);
+}
+
+button:hover {
+    background-color: rgb(39, 38, 38);
+    color: rgb(174, 255, 231);
+}
+
+.error_option {
+    background-color: rgb(95, 6, 6);
+    width: 400px;
+    margin: 50px auto;
+    text-align: center;
+    padding: 10px;
+    color: azure;
+    border-radius: 10px;
+    font-size: 30px;
+    position: fixed;
+    top: 0;
+    right: 20px;
+}
+
+.error_option h2 {
+    font-size: 40px;
+}
+
+.hide {
+    display: none;
+}
+
+
+.history_container {
+    width: 800px;
+    margin: 110px auto;
+    display: flex;
+    flex-direction: column-reverse;
+    gap: 40px;
+}
+
+.history_box {
+    width: 100%;
+    background-color: rgb(39, 38, 38);
+    outline: 2px solid rgb(174, 255, 231);
+    display: flex;
+    justify-content: space-evenly;
+    color: white;
+    font-size: 22px;
+    position: relative;
+
+}
+
+
+.time_history {
+    position: absolute;
+    top: -21px;
+    right: 2px;
+    border: 3px solid rgb(174, 255, 231);
+    border-bottom-color: rgb(38, 38, 38);
+    padding: 0 10px;
+    border-top-left-radius: 20px;
+    font-size: 14px;
+}
+
+.anim {
+    animation: fade-in 0.7s ease-in-out;
+}
+
+@keyframes fade-in {
+    from {
+        transform: translateY(-200px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0px);
+        opacity: 1;
+    }
+}
